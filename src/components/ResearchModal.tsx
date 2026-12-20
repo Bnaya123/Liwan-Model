@@ -111,7 +111,7 @@ export function ResearchModal({ lang, onClose }: ResearchModalProps) {
         ) : (
           <div className="flex-1 bg-[#e8e4db]">
             <iframe
-              src="/assets/aistudio/IJARET_13_03_002_6e062718.pdf"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/IJARET_13_03_002_6e062718.pdf`}
               title={t.pdfTitle}
               className="w-full h-full border-0"
             />
