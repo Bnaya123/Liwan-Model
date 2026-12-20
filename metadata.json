@@ -1,0 +1,8 @@
+{
+  "name": "Liwan Studio — Interactive 3D Liwan House Modeler",
+  "description": "Interactive parametric 3D architectural modeler and heritage explorer for traditional Levantine & Palestinian Central Hall (Liwan) houses, featuring historical case studies, cutaway views, live 2D floor plans, and GLB/SVG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
